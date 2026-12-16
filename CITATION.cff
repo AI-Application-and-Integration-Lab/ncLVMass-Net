@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "ncLVMass-Net"
+version: 1.3
+date-released: 2026-11-05
+license: Apache-2.0
+abstract: "An AI Model for Left Ventricular Myocardium Segmentation and Quantification from Non-Contrast Cardiac CT"
+repository-code: "https://github.com/AI-Application-and-Integration-Lab/ncLVMass-Net"
+
+authors:
+  - family-names: "Li"
+    given-names: "Jia-Da"
+    affiliation: "National Taiwan University"
+    orcid: "https://orcid.org/0000-0002-2308-912X"
+  - family-names: "Lee"
+    given-names: "Wen-Jeng"
+    affiliation: "National Taiwan University Hospital"
+    orcid: "https://orcid.org/0000-0003-3267-4811"
+  - family-names: "Huang"
+    given-names: "Cheng-Chia"
+    affiliation: "National Taiwan University"
+    orcid: "https://orcid.org/0009-0003-9036-7972"
+  - family-names: "Chen"
+    given-names: "Tzung-Dau"
+    affiliation: "National Taiwan University"
+    orcid: "https://orcid.org/0000-0002-2959-2471"
+  - family-names: "Wang"
+    given-names: "Tzung-Dau"
+    affiliation: "National Taiwan University Hospital and National Taiwan University College of Medicine"
+    orcid: "https://orcid.org/0000-0002-7180-3607"
+  # 若需將研究團隊或機構本身列為共同作者，可使用 name 欄位：
+  - name: "AI Application and Integration Lab"
+  - name: "National Taiwan University"
+
+keywords:
+  - "Left ventricular mass"
+  - "myocardium segmentation"
+  - "non-contrast cardiac CT"
